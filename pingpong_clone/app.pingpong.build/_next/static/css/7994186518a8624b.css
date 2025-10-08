@@ -1,0 +1,1 @@
+.loading{animation:circle .75s linear infinite}@keyframes circle{0%{transform:rotate(0)}20%{transform:rotate(60)}50%{transform:rotate(200deg)}to{transform:rotate(1turn)}}
